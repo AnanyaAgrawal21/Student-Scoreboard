@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  background: #02111b;
+  color: white;
+  text-align: center;
+}
+
+.header {
+  padding: 20px;
+}
+
+.form input,
+.form button {
+  padding: 10px;
+  margin: 10px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px;
+}
+
+.card {
+  border: 1px solid cyan;
+  padding: 20px;
+  width: 200px;
+}
+
+table {
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.pass {
+  color: green;
+}
+
+.fail {
+  color: red;
+}
